@@ -15,5 +15,6 @@ To be explain
 > * Length
 
 # CHANNELs
+1. https://www.youtube.com/@bradleyanimation120/videos
 
 # EXPERIMENTAL
