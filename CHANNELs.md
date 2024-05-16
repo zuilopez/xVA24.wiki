@@ -1,7 +1,7 @@
 `Difficulty`
 `Level`
 `Basic`
-'Amateur'
+`Amateur`
 `Advance`
 `Learnt`
 
