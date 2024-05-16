@@ -1,13 +1,7 @@
-`Để làm gì?`
+GEO `Node `giải thích sâu # [NODE explain](https://github.com/zuilopez/xVA24/wiki/NODE-xplain)
 
-- GEO `Node `giải thích sâu
-# [NODE explain](https://github.com/zuilopez/xVA24/wiki/NODE-xplain)
+`Kênh hay` # [Channels](https://github.com/zuilopez/xVA24/wiki/CHANNELs)
 
-- `Kênh hay`
-# [Channels](https://github.com/zuilopez/xVA24/wiki/CHANNELs)
+Chia sẻ `thử nghiệm`, dự án # EXPERIMENTAL
 
-- Chia sẻ `thử nghiệm`, dự án
-# EXPERIMENTAL
-
-- `Nghệ sĩ` học hỏi
-# [Artists](https://github.com/zuilopez/xVA24/wiki/Artists)
+`Nghệ sĩ` học hỏi # [Artists](https://github.com/zuilopez/xVA24/wiki/Artists)
