@@ -7,6 +7,10 @@ To be explain
 > * Distance
 > * Length
 
+## Components - Hợp phần
+![image](https://github.com/zuilopez/xVA24/assets/139063917/8e91b70c-f99a-49ed-aa04-5277b1431ea3)
+
+
 ## ARRAY
 - Mesh line ⬇️ 
 
