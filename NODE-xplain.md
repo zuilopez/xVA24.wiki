@@ -7,7 +7,7 @@ To be explain
 > * Distance
 > * Length
 
-ARRAY
+## ARRAY
 - Mesh line ⬇️ 
 
 ![image](https://github.com/zuilopez/xVA24/assets/139063917/d3fb36f1-5358-43b3-9d65-d17530773017)
@@ -19,7 +19,7 @@ ARRAY
 ![image](https://github.com/zuilopez/xVA24/assets/139063917/65e12496-a1d6-4365-969d-aa91958ada3a)
 
 - 
-INSTANCING
+## INSTANCING
 - Instancing basic with Join Geometry & Instance on Points (for more flexibility)
 ![image](https://github.com/zuilopez/xVA24/assets/139063917/7f17cfb9-df68-473e-bc88-add3d852f11c)
 ![image](https://github.com/zuilopez/xVA24/assets/139063917/0dde9163-772b-4ed7-b0ed-caf86ff4996e)
