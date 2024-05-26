@@ -24,6 +24,10 @@ Sự khác nhau giữa Vertex - Control Point - Point
 Bao gồm các thuộc tính có sẵn (Built-in) và tùy chỉnh (Custom)
 ![Snipaste_2024-05-26_16-56-05](https://github.com/zuilopez/xVA24/assets/139063917/d95160a8-71ab-43d6-9f55-d10f3e4f8f14)
 
+Understand Attributes avoid to get lost when using geo node
+![Snipaste_2024-05-26_17-20-41](https://github.com/zuilopez/xVA24/assets/139063917/774a861e-0670-489c-9fd7-4001d272bbc8)
+
+
 
 ## Basic Geo Skills
 ### ARRAY
