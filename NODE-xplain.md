@@ -1,5 +1,3 @@
-# [NODE explain](https://github.com/zuilopez/xVA24.wiki.git)
-
 To be explain
 - Position
 - Noise Pattern
@@ -29,7 +27,7 @@ Understand Attributes avoid to get lost when using geo node
 
 
 
-## Basic Geo Skills
+## Skills
 ### ARRAY
 - Mesh line ⬇️ 
 
