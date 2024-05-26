@@ -8,7 +8,13 @@ To be explain
 > * Length
 
 ## Components - Hợp phần
-![image](https://github.com/zuilopez/xVA24/assets/139063917/8e91b70c-f99a-49ed-aa04-5277b1431ea3)
+![Snipaste_2024-05-26_16-32-42](https://github.com/zuilopez/xVA24/assets/139063917/2b673c20-3568-4e74-abcd-eacde8814f53)
+1. Mesh
+- Face Corner FC use for UV Maps: 1 vertex có thể liên kết vs nhiều mặt khác nhau và mỗi mặt đó tương đương 1 FC
+2. Curve
+3. Point
+4. Volume
+5. Instance
 
 
 ## ARRAY
