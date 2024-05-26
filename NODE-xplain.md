@@ -1,11 +1,34 @@
 To be explain
 - Position
 - Noise Pattern
-- Vector Math:
 > * Distance
 > * Length
 
-## Components - Hợp phần
+# NODE
+> ## Base Nodes
+> - `Transform` Geometry
+> - Join `Geometry`
+> - Instance on Point `Instancing`
+> - `Distribution` Points on Face 
+> - Distribution Points on `Volume`, need Mesh to Volume + Volume to Mesh
+
+> - Math
+> > - Multiply/Divide/Add/Subtract
+> > - Greater than
+> > - Less than
+> > - Distance
+> > - Length
+
+> - Vector Math
+> > - Scale
+
+> - Reading Nodes
+> > - Position
+> > - Index
+
+## Advance Node
+
+## COMPONENTS - Hợp phần
 ![Snipaste_2024-05-26_16-32-42](https://github.com/zuilopez/xVA24/assets/139063917/2b673c20-3568-4e74-abcd-eacde8814f53)
 each COMPONENTS has different DOMAINS
 1. Mesh - 4 domains is vertex, edge, face, face corner
@@ -18,7 +41,7 @@ each COMPONENTS has different DOMAINS
 Sự khác nhau giữa Vertex - Control Point - Point
 ![image](https://github.com/zuilopez/xVA24/assets/139063917/decbc8c6-fc00-4306-9743-4b7432df319c)
 
-## Attributes - Thuộc tính
+## ATTRIBUTES - Thuộc tính
 Bao gồm các thuộc tính có sẵn (Built-in) và tùy chỉnh (Custom)
 ![Snipaste_2024-05-26_16-56-05](https://github.com/zuilopez/xVA24/assets/139063917/d95160a8-71ab-43d6-9f55-d10f3e4f8f14)
 
@@ -27,8 +50,8 @@ Understand Attributes avoid to get lost when using geo node
 
 
 
-## Skills
-### ARRAY
+## SKILLS
+### array
 - Mesh line ⬇️ 
 
 ![image](https://github.com/zuilopez/xVA24/assets/139063917/d3fb36f1-5358-43b3-9d65-d17530773017)
@@ -40,7 +63,7 @@ Understand Attributes avoid to get lost when using geo node
 ![image](https://github.com/zuilopez/xVA24/assets/139063917/65e12496-a1d6-4365-969d-aa91958ada3a)
 
 - 
-### INSTANCING
+### instancing
 - Instancing basic with Join Geometry & Instance on Points (for more flexibility)
 ![image](https://github.com/zuilopez/xVA24/assets/139063917/7f17cfb9-df68-473e-bc88-add3d852f11c)
 ![image](https://github.com/zuilopez/xVA24/assets/139063917/0dde9163-772b-4ed7-b0ed-caf86ff4996e)
