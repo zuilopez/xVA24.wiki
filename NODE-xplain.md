@@ -12,18 +12,18 @@ To be explain
 > - `Distribution` Points on Face 
 > - Distribution Points on `Volume`, need Mesh to Volume + Volume to Mesh
 
-> - Math
+> **Math**
 > > - Multiply/Divide/Add/Subtract
 > > - Greater than
 > > - Less than
 
-> - Vector Math
+> **Vector Math**
 > > - Scale
 > > - Distance
 > > - Length
 
 
-> - Reading Nodes
+> **Reading Nodes**
 > > - Position
 > > - Index
 
