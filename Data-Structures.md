@@ -12,7 +12,7 @@ each COMPONENTS has different DOMAINS
 Sự khác nhau giữa Vertex - Control Point - Point
 ![image](https://github.com/zuilopez/xVA24/assets/139063917/decbc8c6-fc00-4306-9743-4b7432df319c)
 
-# ATTRIBUTES - Thuộc tính
+# [ATTRIBUTES](https://docs.blender.org/manual/en/latest/modeling/geometry_nodes/attributes_reference.html) - Thuộc tính
 > Bao gồm các thuộc tính có sẵn (Built-in) và tùy chỉnh (Custom)
 > ![Snipaste_2024-05-26_16-56-05](https://github.com/zuilopez/xVA24/assets/139063917/d95160a8-71ab-43d6-9f55-d10f3e4f8f14)
 
